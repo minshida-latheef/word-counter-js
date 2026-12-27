@@ -16,7 +16,7 @@ A clean, dark-mode real-time text and word counter built with vanilla HTML, CSS,
 
 \- \*\*Responsive Grid Layout:\*\* Adapts cleanly across desktop and mobile screens.
 
-
+[click to view](https://minshida-latheef.github.io/word-counter-js/)
 
 \## Getting Started
 
