@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordLens | Live Text & Word Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>WordLens</h1>
+      <span id="read-time" class="badge">0 min read</span>
+    </header>
+
+    <textarea id="text-input" rows="8" placeholder="Start typing or paste your text here..." autofocus></textarea>
+
+    <div class="stats">
+      <div class="stat-box">
+        <strong id="word-count">0</strong>
+        <span>Words</span>
+      </div>
+      <div class="stat-box">
+        <strong id="char-count">0</strong>
+        <span>Characters</span>
+      </div>
+      <div class="stat-box">
+        <strong id="sentence-count">0</strong>
+        <span>Sentences</span>
+      </div>
+      <div class="stat-box">
+        <strong id="para-count">0</strong>
+        <span>Paragraphs</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="copy-btn" class="primary">Copy Text</button>
+      <button id="clear-btn" class="secondary">Clear</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
